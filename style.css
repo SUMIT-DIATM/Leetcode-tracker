@@ -1,0 +1,192 @@
+h1{
+    text-align: center;
+    color:rgb(38, 255, 0);
+    font-family: "Playwrite NZ Basic", cursive;
+}
+h2{
+   font-family: "Playwrite NZ Basic", cursive;
+}
+body { 
+  position: relative;
+  margin: 0;
+  min-height: 100vh;
+  background: linear-gradient(to right, #667eea, #764ba2);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+/*main css*/
+main{
+    display: flex;
+}
+/*sections css*/
+section{
+    margin-left:70px;    
+}
+section div{
+  font-family: "Playwrite NZ Basic", cursive;
+  font-optical-sizing: auto;
+  font-weight: 700;
+  font-style: normal; 
+  margin-bottom: 20px;
+  color: brown;
+}
+.second{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items:center;
+}
+.second div{
+  color:rgb(164, 252, 0);
+}
+
+section .x{
+  color: rgb(255, 0, 0);
+}
+.third{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.a{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 16px;;
+
+}
+.third .add{
+  display: flex;
+  justify-content: center;
+  width:30px;
+  padding:px;
+  background-color: black;
+  box-shadow: 0 4px 12px rgba(235, 14, 14, 0.926);
+  transition: all 0.2s ease;
+}
+
+
+
+/*asking card css*/
+.hide{
+  display: none !important;
+}
+.card {
+      background: #0e80c1;
+      padding: 24px;
+      width: 320px;
+      border-radius: 12px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+      text-align: center;
+      z-index: 2;
+      position:absolute;
+    }
+
+    .card h2 {
+      font-size: 18px;
+      margin-bottom: 20px;
+      color: #111827;
+    }
+
+    .btn-group {
+      display: flex;
+      gap: 12px;
+      justify-content: center;
+    }
+
+     .btn{
+      flex: 1;
+      padding: 10px;
+      border: none;
+      border-radius: 8px;
+      font-size: 14px;
+      cursor: pointer;
+      color: white;
+      transition: transform 0.2s, opacity 0.2s;
+    }
+
+    button:hover {
+      transform: scale(1.05);
+      opacity: 0.9;
+    }
+
+    .yes {
+      background: #16a34a; /* green */
+    }
+
+    .not-yet {
+      background: #dc2626; /* red */
+    }
+    #confrom{
+      margin-top: 50px;
+       font-family: "Playwrite NZ Basic", cursive;
+    }
+ span{
+      color:red;
+    }
+/*card css end*/
+.blur{
+  filter: blur(2px);
+}
+
+
+
+/*compeltion card*/
+.complete-card {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: #00ff22;
+  padding: 30px 24px;
+  width: 320px;
+  border-radius: 16px;
+  text-align: center;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+  z-index: 10;
+}
+
+.complete-card .icon {
+  font-size: 48px;
+  margin-bottom: 10px;
+}
+
+.complete-card h2 {
+  margin: 10px 0;
+  color: #c31a1a;
+  
+}
+
+.complete-card p {
+   font-family: "Playwrite NZ Basic", cursive;
+  font-size: 18px;
+}
+
+.complete-card span {
+  color: #dc2626;
+  font-weight: bold;
+}
+
+.close-btn {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background: none;
+  border: none;
+  font-size: 16px;
+  cursor: pointer;
+}
+.close-btn:hover{
+  background-color: red;
+}
+
+
+/*last compeletion tick*/
+img{
+  width:25px;
+}
